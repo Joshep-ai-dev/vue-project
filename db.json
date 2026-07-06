@@ -1,0 +1,40 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Vue.js Basics",
+      "description": "Learn the basics of Vue.js, a progressive JavaScript framework.",
+      "price": 19.99,
+      "status": "pending"
+    },
+    {
+      "id": 2,
+      "title": "Advanced Vue.js",
+      "description": "Dive deeper into Vue.js and learn advanced concepts.",
+      "price": 29.99,
+      "status": "pending"
+    },
+    {
+      "id": 3,
+      "title": "Vue.js with Tailwind CSS",
+      "description": "Combine the power of Vue.js with Tailwind CSS for beautiful UIs.",
+      "price": 24.99
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1,
+      "title": "Vue.js Basics",
+      "price": 19.99,
+      "description": "Learn the basics of Vue.js, a progressive JavaScript framework.",
+      "status": "confirmed"
+    },
+    {
+      "id": 3,
+      "title": "Vue.js with Tailwind CSS",
+      "price": 24.99,
+      "description": "Combine the power of Vue.js with Tailwind CSS for beautiful UIs.",
+      "status": "confirmed"
+    }
+  ]
+}
