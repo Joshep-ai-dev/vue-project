@@ -35,6 +35,13 @@
       "price": 24.99,
       "description": "Combine the power of Vue.js with Tailwind CSS for beautiful UIs.",
       "status": "confirmed"
+    },
+    {
+      "id": 2,
+      "title": "Advanced Vue.js",
+      "price": 29.99,
+      "description": "Dive deeper into Vue.js and learn advanced concepts.",
+      "status": "confirmed"
     }
   ]
 }

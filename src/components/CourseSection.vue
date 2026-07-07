@@ -9,7 +9,7 @@
             :title="course.title"
             :price="course.price" 
             :description="course.description"
-            @click="$emit('register', course)">
+            @click="registerCourse(course)">
         </CourseItem>
     </div>
 </template>
@@ -17,6 +17,11 @@
 <script setup>
 import CourseItem from './CourseItem.vue'
 import SkeletonCourseItem from './SkeletonCourseItem.vue'
+
+import useBookings from '../composables/useBookings'
+const {registerCourse} = useBookings()
+
+
 
 import {ref, onMounted} from 'vue'
 
@@ -37,8 +42,6 @@ const fetchCourses = async () => {
     loading.value = false
   }
 }
-
-defineEmits(['register'])
 
 onMounted(() => {
   fetchCourses()
